@@ -1,9 +1,9 @@
 {
-  "version": "0.8.53",
-  "build": 94,
-  "archive_url": "https://github.com/fedorenkodenis/qwerty-beta/releases/download/beta/QWERTY-0.8.53-94.zip",
-  "archive_bytes": 6711313,
-  "archive_sha256": "2dbe1cb8e1be8b233d9aa5a6b27e41bef9a47d8809195f4e7739a10943782576",
+  "version": "0.8.54",
+  "build": 95,
+  "archive_url": "https://github.com/fedorenkodenis/qwerty-beta/releases/download/beta/QWERTY-0.8.54-95.zip",
+  "archive_bytes": 6717675,
+  "archive_sha256": "ed33e877ac004b2d7150cfd46974679120df4a07b40b1d9470b0eb786517797e",
   "bundle_id": "coffee.qwerty.switcher",
   "minimum_system_version": "26.0",
   "architectures": [

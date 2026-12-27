@@ -6,6 +6,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>QWERTY</title>
         <item>
+            <title>0.8.59</title>
+            <pubDate>Mon, 28 Dec 2026 00:21:06 +0300</pubDate>
+            <sparkle:version>100</sparkle:version>
+            <sparkle:shortVersionString>0.8.59</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/fedorenkodenis/qwerty-beta/releases/download/beta/QWERTY-0.8.59-100.zip" length="6800687" type="application/octet-stream" sparkle:edSignature="hKJkTjSlQAfG6BIq+Qi9M+qfvTTzvFnW61rimays2OvlBw6KL6+BFAr2ZLD1YWRGq/r0Qks26rfODBer9TSgCA=="/>
+        </item>
+        <item>
             <title>0.8.58</title>
             <pubDate>Sun, 27 Dec 2026 22:53:34 +0300</pubDate>
             <sparkle:version>99</sparkle:version>
@@ -112,6 +120,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: yR8msEq3uPbBcDjzpt0BE+qRpRxWDLtdW1252U6yiRwwFBJJUY/5Nx38bTqfMOCGexEy/YXRZh0eAIjds+MQBQ==
-length: 8399
+edSignature: kRm9R4wLszL+9DTdbWNiF1RZk1dnEmDT/tBjK7VkL8OBqAxi8UcBPdQEPrMRbROm+E0tHs2s2XA5Y+ftSXUcBQ==
+length: 9014
 -->
